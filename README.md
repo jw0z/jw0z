@@ -1,5 +1,5 @@
 - 👋 hi there
-- 🛡️ defending by day (#dfir #threathunting...), breaking things by night
+- 🛡️ defending by day, breaking things by night · #dfir #threathunting #purplelab
 - 🐝 these days I'm building [BeeHive](https://github.com/beehive-hq)
 
 <!--
