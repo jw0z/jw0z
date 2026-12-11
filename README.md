@@ -1,4 +1,6 @@
-## Hi there 👋
+- 👋 hi there
+- 🛡️ defending by day, breaking things by night
+- 🐝 these days I'm building [BeeHive](https://github.com/beehive-hq)
 
 <!--
 **jw0z/jw0z** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
